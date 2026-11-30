@@ -1,2 +1,3 @@
 data/historical_contracts.csv
 data/*.parquet
+.venv/
